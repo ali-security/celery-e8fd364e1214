@@ -1,26 +1,6 @@
 name: Docker
 
 on:
-    pull_request:
-      branches: [ 'main']
-      paths:
-          - '**.py'
-          - '**.txt'
-          - '**.toml'
-          - '/docker/**'
-          - '.github/workflows/docker.yml'
-          - 'docker/Dockerfile'
-          - 't/smoke/workers/docker/**'
-    push:
-      branches: [ 'main']
-      paths:
-          - '**.py'
-          - '**.txt'
-          - '**.toml'
-          - '/docker/**'
-          - '.github/workflows/docker.yml'
-          - 'docker/Dockerfile'
-          - 't/smoke/workers/docker/**'
     workflow_dispatch:
 
 
